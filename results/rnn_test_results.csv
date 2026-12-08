@@ -1,0 +1,7 @@
+model,config,embedding,test_accuracy,test_macro_f1,clean_accuracy,clean_macro_f1
+SimpleRNN,3,Word2Vec,0.5308,0.5344,0.6428,0.6338
+GRU,1,GloVe,0.5876,0.5849,0.7978,0.7958
+LSTM,1,GloVe,0.5855,0.5841,0.783,0.7826
+BiRNN,4,Word2Vec,0.5111,0.5077,0.728,0.723
+BiGRU,3,Word2Vec,0.5374,0.5308,0.7877,0.782
+BiLSTM,1,GloVe,0.5634,0.5571,0.7889,0.7826
