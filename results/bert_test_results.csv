@@ -1,0 +1,3 @@
+model,config,role,test_accuracy,test_macro_f1,clean_accuracy,clean_macro_f1
+BERT Base,1,benchmark setup (max_len 256),0.6392,0.6378,0.8279,0.8246
+BERT Base,3,best config (chosen by validation),0.6368,0.6362,0.8427,0.8402

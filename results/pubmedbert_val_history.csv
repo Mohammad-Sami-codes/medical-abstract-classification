@@ -1,0 +1,4 @@
+model,epoch,train_loss,val_macro_f1
+PubMedBERT,1,0.9784,0.6515
+PubMedBERT,2,0.7166,0.668
+PubMedBERT,3,0.6075,0.6775

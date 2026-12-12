@@ -1,0 +1,4 @@
+model,config,max_len,lr,best_epoch,val_macro_f1,train_time_min
+BERT Base,1,256,2e-05,3,0.6466,7.2
+BERT Base,2,512,2e-05,3,0.6435,13.6
+BERT Base,3,512,3e-05,3,0.6507,13.6
