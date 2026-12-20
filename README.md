@@ -20,3 +20,31 @@ Multi-class classification of medical research abstracts into 5 disease categori
 Duplicate abstracts in this dataset carry conflicting labels, and about 41% of the test set is affected. We report scores on both the full test set and a clean subset.
 ## Results
 ![All models comparison](results/all_models_comparison.png)
+
+## Demo
+
+We built a small web app with Gradio. You paste a medical abstract and it shows the chance for each of the 5 diseases.
+
+- Diseases above 50% are predicted.
+- Diseases between 25% and 50% are shown as "possibly also".
+- One abstract can get more than one disease.
+
+The model is the multi-label PubMedBERT from notebook 06. It is public on Hugging Face:
+[Mohammad-Sami-codes/medical-abstract-multilabel-pubmedbert](https://huggingface.co/Mohammad-Sami-codes/medical-abstract-multilabel-pubmedbert)
+
+### How to run
+
+```
+cd demo
+pip install -r requirements.txt
+python app.py
+```
+
+The model downloads the first time (about 440 MB). Then open the link shown in the terminal.
+
+### Screenshots
+
+![Example 1](demo/demo_example1.png)
+![Example 2](demo/demo_example2.png)
+
+This is a research demo only. It is not medical advice.
