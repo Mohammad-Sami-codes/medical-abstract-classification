@@ -22,8 +22,10 @@ Duplicate abstracts in this dataset carry conflicting labels, and about 41% of t
 ![All models comparison](results/all_models_comparison.png)
 
 ## Demo
+**Live demo:** https://medabs-classifier.streamlit.app
+(If the app is asleep, click "Yes, get this app back up" and wait about a minute.)
 
-We built a small web app with Gradio. You paste a medical abstract and it shows the chance for each of the 5 diseases.
+We built a small web app. You paste a medical abstract and it shows the chance for each of the 5 diseases. The online version uses Streamlit (`demo/deploy/`). A Gradio version (`demo/app.py`) can run on your own PC.
 
 - Diseases above 50% are predicted.
 - Diseases between 25% and 50% are shown as "possibly also".
